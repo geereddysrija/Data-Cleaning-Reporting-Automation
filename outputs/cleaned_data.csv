@@ -1,0 +1,501 @@
+customer_id,first_name,last_name,age,email,phone,region,category,order_date,order_amount,quantity,rating,discount_rate,status,net_amount,order_year,order_month,order_quarter,full_name
+CUST-1215,Robert,Jones,,robert.jones@yahoo.com,(701) 851-0679,West,Beauty,2021-11-22,1442.87,33,1.6,0.31,Pending,995.58,2021,11,2021Q4,Robert Jones
+CUST-1361,Jennifer,Wilson,67,jennifer.wilson@gmail.com,,North,Sports,2020-08-15,598.47,28,2.6,0.1,Active,538.62,2020,8,2020Q3,Jennifer Wilson
+CUST-1104,Barbara,Jackson,57,,(189) 141-1739,West,Home,2022-12-07,825.41,14,,0.42,Inactive,478.74,2022,12,2022Q4,Barbara Jackson
+CUST-1014,Joseph,Johnson,72,joseph.johnson@hotmail.com,(895) 798-6872,North,Beauty,,561.85,16,,0.04,Inactive,539.38,,,,Joseph Johnson
+CUST-1176,John,Smith,,john.smith@company.org,(772) 625-7016,North,Sports,2021-08-30,1399.13,14,,0.34,Inactive,923.43,2021,8,2021Q3,John Smith
+CUST-1414,Sarah,Jackson,38,sarah.jackson@company.org,(793) 521-9626,,Sports,2021-12-24,1432.72,,3.6,0.01,Inactive,1418.39,2021,12,2021Q4,Sarah Jackson
+CUST-1087,Jennifer,Smith,53,jennifer.smith@hotmail.com,(210) 032-3651,East,Electronics,,,,,0.22,Active,,,,,Jennifer Smith
+CUST-1393,David,Miller,36,david.miller@yahoo.com,(969) 882-9045,South,Sports,2023-08-27,935.23,41,4.0,0.14,Pending,804.3,2023,8,2023Q3,David Miller
+CUST-1263,Barbara,Brown,61,barbara.brown@yahoo.com,,West,Electronics,2020-09-24,1177.26,13,4.8,0.24,Active,894.72,2020,9,2020Q3,Barbara Brown
+CUST-1103,Robert,Taylor,66,robert.taylor@hotmail.com,,North,Home,2021-06-07,1191.91,2,2.5,0.08,Pending,1096.56,2021,6,2021Q2,Robert Taylor
+CUST-1031,Jessica,Jones,71,jessica.jones@outlook.com,(537) 735-1585,North,Electronics,,1650.14,41,2.0,0.03,Inactive,1600.64,,,,Jessica Jones
+CUST-1192,Richard,Taylor,69,richard.taylor@yahoo.com,(852) 945-6371,Central,Electronics,2021-06-27,1151.31,6,,0.0184,Churned,1130.13,2021,6,2021Q2,Richard Taylor
+CUST-1142,Susan,Jackson,73,,(604) 805-8925,South,Home,2020-11-09,1994.76,37,4.1,0.24,Inactive,1516.02,2020,11,2020Q4,Susan Jackson
+CUST-1304,Linda,Johnson,,,,East,Beauty,2022-10-21,122.73,,1.1,0.44,Active,68.73,2022,10,2022Q4,Linda Johnson
+CUST-1007,Patricia,Johnson,23,patricia.johnson@hotmail.com,(602) 606-4746,North,Electronics,2022-09-23,443.22,4,2.9,0.1,Churned,398.9,2022,9,2022Q3,Patricia Johnson
+CUST-1260,Jennifer,Jones,,jennifer.jones@yahoo.com,(402) 665-0237,Central,Beauty,2022-09-28,1366.66,,,0.06,Pending,1284.66,2022,9,2022Q3,Jennifer Jones
+CUST-1404,James,Moore,66,james.moore@company.org,(317) 653-9705,Central,Home,2023-12-12,827.11,44,3.0,0.19,Active,669.96,2023,12,2023Q4,James Moore
+CUST-1156,Sarah,Anderson,,sarah.anderson@company.org,,East,Beauty,,215.17,2,2.3,0.16,Inactive,180.74,,,,Sarah Anderson
+CUST-1178,John,Miller,,,(112) 412-7238,North,Electronics,,953.07,2,4.3,0.0362,Inactive,918.57,,,,John Miller
+CUST-1175,Michael,Harris,18,michael.harris@yahoo.com,(693) 929-0600,South,Electronics,2022-10-29,794.7,7,4.0,0.11,Churned,707.28,2022,10,2022Q4,Michael Harris
+CUST-1065,Joseph,Garcia,26,joseph.garcia@company.org,(080) 100-6231,North,Electronics,2022-11-01,1239.49,31,3.2,0.14,Churned,1065.96,2022,11,2022Q4,Joseph Garcia
+CUST-1340,Jessica,Jones,47,jessica.jones@outlook.com,(305) 319-4979,South,Home,2021-11-04,1860.45,,1.8,0.1,Pending,1674.4,2021,11,2021Q4,Jessica Jones
+CUST-1174,Sarah,Johnson,31,sarah.johnson@hotmail.com,(735) 435-2090,,Sports,2022-08-11,1523.08,11,3.3,0.1,Active,1370.77,2022,8,2022Q3,Sarah Johnson
+CUST-1033,Barbara,White,48,barbara.white@gmail.com,(711) 592-1249,North,Beauty,,1065.81,7,,0.22,Churned,831.33,,,,Barbara White
+CUST-1460,Mary,Wilson,58,mary.wilson@outlook.com,(628) 397-6205,West,Electronics,,886.89,4,4.1,0.0108,Pending,877.31,,,,Mary Wilson
+CUST-1309,James,Taylor,73,,,Central,Apparel,2022-08-15,,,3.3,0.13,Inactive,,2022,8,2022Q3,James Taylor
+CUST-1218,Mary,Miller,49,,,East,Sports,2020-02-08,1176.48,42,2.8,0.39,Pending,717.65,2020,2,2020Q1,Mary Miller
+CUST-1483,Sarah,Johnson,41,sarah.johnson@yahoo.com,(402) 990-7166,South,Beauty,2021-04-12,,22,3.6,0.14,Churned,,2021,4,2021Q2,Sarah Johnson
+CUST-1389,John,Wilson,40,,(583) 392-0567,North,Electronics,2024-06-18,1799.19,49,2.5,0.0274,Inactive,1749.89,2024,6,2024Q2,John Wilson
+CUST-1384,Robert,White,26,robert.white@hotmail.com,(095) 799-2707,North,Beauty,,147.09,,4.8,0.47,Inactive,77.96,,,,Robert White
+CUST-1028,Joseph,Thomas,58,,(367) 136-9594,West,Apparel,2023-09-10,1136.2,,3.4,0.31,Inactive,783.98,2023,9,2023Q3,Joseph Thomas
+CUST-1011,Patricia,Moore,,patricia.moore@hotmail.com,(330) 365-4145,Central,Home,,239.53,17,3.9,0.26,Inactive,177.25,,,,Patricia Moore
+CUST-1259,Joseph,Harris,18,joseph.harris@outlook.com,(052) 650-1673,East,Apparel,2020-11-10,979.95,15,,,Inactive,,2020,11,2020Q4,Joseph Harris
+CUST-1500,Patricia,Harris,,patricia.harris@yahoo.com,,West,Home,2020-12-02,1463.59,34,2.7,0.43,Inactive,834.25,2020,12,2020Q4,Patricia Harris
+CUST-1050,Jennifer,Taylor,70,jennifer.taylor@company.org,,East,Sports,2023-11-03,155.22,31,2.3,0.43,Active,88.48,2023,11,2023Q4,Jennifer Taylor
+CUST-1333,Sarah,Taylor,29,sarah.taylor@hotmail.com,(079) 799-6673,Central,Electronics,2023-05-15,,15,2.7,0.3,Pending,,2023,5,2023Q2,Sarah Taylor
+CUST-1234,Michael,White,18,michael.white@hotmail.com,(385) 977-7901,South,Sports,2022-07-23,1426.18,12,2.8,,Pending,,2022,7,2022Q3,Michael White
+CUST-1168,Mary,Williams,67,mary.williams@hotmail.com,(006) 425-6908,Central,Home,2022-04-07,,31,3.7,0.48,Inactive,,2022,4,2022Q2,Mary Williams
+CUST-1114,Patricia,Moore,,patricia.moore@outlook.com,,West,Electronics,2024-05-02,1257.6,,,,Inactive,,2024,5,2024Q2,Patricia Moore
+CUST-1463,Michael,Wilson,48,,,West,Beauty,2020-07-28,1861.87,22,3.4,0.41,Churned,1098.5,2020,7,2020Q3,Michael Wilson
+CUST-1307,Richard,Harris,,richard.harris@yahoo.com,(537) 458-4384,South,Sports,2022-10-28,1801.85,18,2.2,0.36,Inactive,1153.18,2022,10,2022Q4,Richard Harris
+CUST-1047,Jennifer,Smith,20,jennifer.smith@outlook.com,(909) 275-5719,Central,Electronics,2022-03-26,506.73,32,4.1,,Inactive,,2022,3,2022Q1,Jennifer Smith
+CUST-1466,Mary,Davis,64,mary.davis@outlook.com,(424) 959-8811,East,Apparel,2023-07-06,1925.24,42,4.6,0.1,Inactive,1732.72,2023,7,2023Q3,Mary Davis
+CUST-1041,John,Jackson,19,john.jackson@yahoo.com,(733) 221-4188,South,Beauty,2021-11-20,,50,1.2,0.48,Pending,,2021,11,2021Q4,John Jackson
+CUST-1213,James,White,69,,(354) 492-6831,South,Sports,2021-01-29,301.64,6,2.8,0.29,Inactive,214.16,2021,1,2021Q1,James White
+CUST-1325,Sarah,Jones,43,sarah.jones@hotmail.com,,South,Apparel,2024-01-03,,48,3.9,,,,2024,1,2024Q1,Sarah Jones
+CUST-1072,Patricia,Smith,32,patricia.smith@company.org,(937) 567-9825,West,Apparel,,180.85,23,2.9,0.35,,117.55,,,,Patricia Smith
+CUST-1381,Richard,Jones,,richard.jones@hotmail.com,(767) 555-6283,West,Home,2021-01-26,1748.48,30,2.2,,Churned,,2021,1,2021Q1,Richard Jones
+CUST-1112,William,Miller,,,(893) 347-2122,South,Electronics,2020-03-24,0.0,1,,0.31,Active,0.0,2020,3,2020Q1,William Miller
+CUST-1403,John,Williams,,john.williams@hotmail.com,(945) 653-4699,West,Beauty,2023-04-30,1954.26,17,4.1,0.44,Churned,1094.39,2023,4,2023Q2,John Williams
+CUST-1149,Mary,Davis,65,,(034) 764-4726,Central,Beauty,,932.52,33,1.5,0.09,Churned,848.59,,,,Mary Davis
+CUST-1054,Sarah,Garcia,27,sarah.garcia@gmail.com,(756) 263-6897,Central,Home,2022-11-28,1996.26,12,2.4,0.32,Churned,1357.46,2022,11,2022Q4,Sarah Garcia
+CUST-1294,Linda,Harris,70,,,,Sports,2021-06-11,922.91,,1.5,0.1,Pending,830.62,2021,6,2021Q2,Linda Harris
+CUST-1049,Jessica,Williams,59,jessica.williams@company.org,(892) 268-0182,Central,Apparel,2021-10-22,0.0,17,3.5,0.32,Active,0.0,2021,10,2021Q4,Jessica Williams
+CUST-1051,Susan,Brown,47,susan.brown@yahoo.com,(046) 963-2595,South,Apparel,2022-10-17,1759.36,26,2.4,0.44,Churned,985.24,2022,10,2022Q4,Susan Brown
+CUST-1211,Joseph,Jones,23,joseph.jones@yahoo.com,(602) 908-4668,,Apparel,2021-10-04,,45,3.5,0.17,Churned,,2021,10,2021Q4,Joseph Jones
+CUST-1476,Patricia,Harris,47,,(920) 522-2999,Central,Sports,2020-12-16,1600.81,41,1.9,0.35,Active,1040.53,2020,12,2020Q4,Patricia Harris
+CUST-1045,Patricia,Taylor,40,,,East,Home,2021-10-08,1978.35,49,4.5,0.18,Active,1622.25,2021,10,2021Q4,Patricia Taylor
+CUST-1200,Jessica,Wilson,53,jessica.wilson@yahoo.com,(599) 004-8964,South,Electronics,2020-09-27,366.95,,3.8,0.16,Inactive,308.24,2020,9,2020Q3,Jessica Wilson
+CUST-1153,John,Harris,,john.harris@outlook.com,(952) 997-8772,West,Home,2021-08-17,57.73,14,2.3,0.01,Active,57.15,2021,8,2021Q3,John Harris
+CUST-1276,Barbara,Williams,47,barbara.williams@outlook.com,(495) 511-2747,Central,Beauty,,1943.64,19,2.8,0.16,Active,1632.66,,,,Barbara Williams
+CUST-1409,James,Jackson,63,james.jackson@gmail.com,(647) 548-9547,East,Electronics,2024-03-31,1847.67,37,4.9,,Pending,,2024,3,2024Q1,James Jackson
+CUST-1107,Jessica,Davis,60,,(854) 540-0644,Central,Home,2021-07-23,,6,4.4,0.25,Active,,2021,7,2021Q3,Jessica Davis
+CUST-1008,John,Williams,25,john.williams@company.org,(169) 985-4353,North,Electronics,2023-10-07,1858.75,,,0.44,Churned,1040.9,2023,10,2023Q4,John Williams
+CUST-1412,Mary,Johnson,24,,(630) 900-1594,Central,Sports,2021-04-17,1145.53,16,,0.19,Inactive,927.88,2021,4,2021Q2,Mary Johnson
+CUST-1207,Richard,Johnson,,richard.johnson@hotmail.com,(799) 840-7678,,Home,2023-10-21,130.8,36,1.5,0.22,Pending,102.02,2023,10,2023Q4,Richard Johnson
+CUST-1172,Robert,Wilson,,robert.wilson@company.org,(927) 914-5608,,Apparel,2022-12-21,1726.83,30,1.2,0.42,Inactive,1001.56,2022,12,2022Q4,Robert Wilson
+CUST-1155,Susan,Williams,71,susan.williams@hotmail.com,(299) 629-1450,North,Beauty,2022-10-14,1660.62,12,4.7,0.24,Inactive,1262.07,2022,10,2022Q4,Susan Williams
+CUST-1101,Susan,Wilson,47,susan.wilson@company.org,,South,Beauty,,,30,3.0,0.32,Active,,,,,Susan Wilson
+CUST-1313,Joseph,Taylor,71,joseph.taylor@yahoo.com,(537) 513-7651,South,Sports,2020-06-05,1214.38,,4.1,0.07,Inactive,1129.37,2020,6,2020Q2,Joseph Taylor
+CUST-1137,Susan,White,62,susan.white@yahoo.com,(077) 848-7392,West,Apparel,2024-02-08,1664.39,5,,0.1,Inactive,1497.95,2024,2,2024Q1,Susan White
+CUST-1127,Susan,Smith,36,susan.smith@outlook.com,(275) 539-4237,North,Electronics,2021-05-10,413.51,10,4.8,,Churned,,2021,5,2021Q2,Susan Smith
+CUST-1343,Linda,Jones,56,linda.jones@gmail.com,,East,Electronics,2020-11-26,,13,1.8,0.0496,Active,,2020,11,2020Q4,Linda Jones
+CUST-1426,Robert,Jones,67,robert.jones@company.org,(766) 189-4370,West,Beauty,2021-01-27,72.45,12,4.1,0.41,Pending,42.75,2021,1,2021Q1,Robert Jones
+CUST-1480,Mary,Miller,48,mary.miller@company.org,,North,Electronics,2023-12-05,1507.79,50,,0.02,Active,1477.63,2023,12,2023Q4,Mary Miller
+CUST-1368,Jennifer,Moore,30,,(642) 585-6261,North,Sports,,890.65,,4.3,0.11,Inactive,792.68,,,,Jennifer Moore
+CUST-1439,Barbara,Wilson,,barbara.wilson@gmail.com,(058) 695-0732,Central,Sports,2024-01-16,1611.14,,2.4,0.1,Churned,1450.03,2024,1,2024Q1,Barbara Wilson
+CUST-1457,Patricia,Garcia,67,patricia.garcia@hotmail.com,(806) 908-7261,South,Home,2020-03-03,,15,3.7,0.45,Churned,,2020,3,2020Q1,Patricia Garcia
+CUST-1378,Michael,Williams,30,michael.williams@gmail.com,(113) 062-1136,East,Electronics,2024-02-21,1540.56,13,,0.13,Churned,1340.29,2024,2,2024Q1,Michael Williams
+CUST-1349,Patricia,White,18,patricia.white@company.org,(258) 784-4483,Central,Sports,2023-02-23,,32,1.7,0.15,Pending,,2023,2,2023Q1,Patricia White
+CUST-1115,Robert,Smith,20,,(128) 788-4869,North,Home,2023-10-10,1286.43,38,1.4,0.04,,1234.97,2023,10,2023Q4,Robert Smith
+CUST-1474,Jessica,White,59,jessica.white@gmail.com,(825) 431-8328,North,Electronics,2021-01-24,1217.09,41,4.0,0.21,Pending,961.5,2021,1,2021Q1,Jessica White
+CUST-1212,Michael,Anderson,52,michael.anderson@yahoo.com,(843) 188-4852,North,Home,2024-06-19,490.27,33,3.5,0.33,Inactive,328.48,2024,6,2024Q2,Michael Anderson
+CUST-1345,Patricia,Garcia,60,,(341) 517-7345,North,Apparel,2021-11-08,1140.78,10,3.3,0.36,Inactive,730.1,2021,11,2021Q4,Patricia Garcia
+CUST-1302,Susan,Moore,19,susan.moore@gmail.com,(753) 312-6610,West,Home,2020-03-17,754.9,12,5.0,0.13,Active,656.76,2020,3,2020Q1,Susan Moore
+CUST-1358,Robert,Garcia,68,robert.garcia@yahoo.com,,South,Electronics,2020-04-05,1201.03,1,5.0,0.49,Pending,612.53,2020,4,2020Q2,Robert Garcia
+CUST-1388,John,Miller,66,john.miller@company.org,(530) 693-5882,North,Beauty,2020-11-26,992.91,49,1.0,0.29,Pending,704.97,2020,11,2020Q4,John Miller
+CUST-1494,Patricia,Davis,70,patricia.davis@gmail.com,(760) 523-0458,North,Sports,,727.03,32,,0.0209,Active,711.84,,,,Patricia Davis
+CUST-1264,Robert,Johnson,44,robert.johnson@company.org,(571) 617-6880,West,Sports,2023-11-27,,13,3.1,0.22,Churned,,2023,11,2023Q4,Robert Johnson
+CUST-1058,Robert,Harris,18,,(549) 904-5301,East,Home,,1776.72,,1.9,0.23,Churned,1368.07,,,,Robert Harris
+CUST-1209,Mary,Williams,25,mary.williams@company.org,,North,Sports,,1513.97,40,3.0,0.1,Active,1362.57,,,,Mary Williams
+CUST-1163,William,White,51,william.white@hotmail.com,(189) 490-5807,Central,Beauty,2022-08-18,847.82,19,3.9,0.24,Inactive,644.34,2022,8,2022Q3,William White
+CUST-1116,Richard,Smith,52,,(842) 450-8821,West,Beauty,2023-05-06,1894.49,47,1.6,0.13,,1648.21,2023,5,2023Q2,Richard Smith
+CUST-1195,Susan,Williams,33,,,East,Home,2024-02-18,1490.48,7,2.0,0.19,Pending,1207.29,2024,2,2024Q1,Susan Williams
+CUST-1246,Patricia,Smith,64,,(435) 797-8630,Central,Electronics,,1474.27,32,,,Inactive,,,,,Patricia Smith
+CUST-1187,Patricia,Miller,41,patricia.miller@gmail.com,(566) 383-6151,West,Apparel,2020-10-05,1412.41,21,,0.22,Pending,1101.68,2020,10,2020Q4,Patricia Miller
+CUST-1004,Joseph,Wilson,61,,,Central,Electronics,,1020.25,11,,0.44,Churned,571.34,,,,Joseph Wilson
+CUST-1094,Sarah,Harris,59,,(527) 047-7434,North,Home,2024-03-20,,38,,0.24,,,2024,3,2024Q1,Sarah Harris
+CUST-1100,David,Jones,,david.jones@hotmail.com,,South,Beauty,2023-09-08,204.23,36,3.6,0.1,Inactive,183.81,2023,9,2023Q3,David Jones
+CUST-1180,Mary,Taylor,41,mary.taylor@yahoo.com,(106) 727-5208,Central,Beauty,2023-12-15,,37,2.4,0.02,Pending,,2023,12,2023Q4,Mary Taylor
+CUST-1317,Michael,Smith,41,michael.smith@company.org,(782) 741-1767,East,Apparel,2020-10-07,241.76,15,2.3,0.34,,159.56,2020,10,2020Q4,Michael Smith
+CUST-1428,Michael,Jackson,64,michael.jackson@company.org,,North,Apparel,2023-05-31,637.21,,4.6,,Churned,,2023,5,2023Q2,Michael Jackson
+CUST-1181,James,Moore,46,james.moore@gmail.com,,South,Beauty,2022-03-18,1210.31,43,2.5,0.1,Pending,1089.28,2022,3,2022Q1,James Moore
+CUST-1270,John,Smith,38,,(196) 421-5226,West,Home,2022-05-18,833.75,,3.0,0.41,Churned,491.91,2022,5,2022Q2,John Smith
+CUST-1336,Jennifer,Jackson,37,jennifer.jackson@hotmail.com,,,Home,2020-01-26,1153.62,32,4.1,0.0341,Pending,1114.28,2020,1,2020Q1,Jennifer Jackson
+CUST-1323,James,Harris,66,james.harris@hotmail.com,,Central,Sports,2020-06-20,423.29,6,3.9,0.38,,262.44,2020,6,2020Q2,James Harris
+CUST-1085,David,Smith,24,david.smith@yahoo.com,(024) 103-8657,South,Apparel,2022-11-01,794.76,,4.4,0.42,Inactive,460.96,2022,11,2022Q4,David Smith
+CUST-1330,David,Taylor,,david.taylor@hotmail.com,(013) 824-1270,East,Electronics,2023-11-11,,20,2.9,,Inactive,,2023,11,2023Q4,David Taylor
+CUST-1119,Joseph,Williams,50,joseph.williams@company.org,(827) 229-9275,West,Electronics,2022-09-25,745.18,24,4.9,,Active,,2022,9,2022Q3,Joseph Williams
+CUST-1003,Linda,Taylor,,linda.taylor@hotmail.com,(395) 376-7242,North,Beauty,2023-01-08,862.58,9,4.4,0.34,Active,569.3,2023,1,2023Q1,Linda Taylor
+CUST-1092,William,Miller,40,william.miller@gmail.com,,North,Electronics,2023-03-29,156.68,21,1.7,0.27,Inactive,114.38,2023,3,2023Q1,William Miller
+CUST-1143,William,Williams,67,william.williams@hotmail.com,(769) 389-8331,,Electronics,2021-10-24,1346.78,21,,0.4,Inactive,808.07,2021,10,2021Q4,William Williams
+CUST-1029,Robert,Brown,68,robert.brown@outlook.com,,West,Electronics,,1888.93,22,4.0,,Active,,,,,Robert Brown
+CUST-1052,James,Brown,74,james.brown@hotmail.com,(609) 835-8416,East,Sports,,1250.25,7,4.0,0.25,Inactive,937.69,,,,James Brown
+CUST-1319,Linda,Thomas,,linda.thomas@outlook.com,(475) 231-1232,West,Beauty,2022-07-04,,43,,0.24,Active,,2022,7,2022Q3,Linda Thomas
+CUST-1133,Linda,Williams,41,linda.williams@outlook.com,(825) 478-0774,South,Apparel,2024-06-22,1595.57,36,2.6,0.21,Churned,1260.5,2024,6,2024Q2,Linda Williams
+CUST-1126,Michael,White,34,michael.white@gmail.com,(845) 184-8947,West,Electronics,2024-04-25,1922.87,,1.3,0.34,Inactive,1269.09,2024,4,2024Q2,Michael White
+CUST-1189,Richard,Harris,27,richard.harris@outlook.com,(320) 101-7026,West,Apparel,2020-11-08,201.7,50,3.6,0.17,Inactive,167.41,2020,11,2020Q4,Richard Harris
+CUST-1391,Sarah,Smith,39,sarah.smith@company.org,(192) 845-5259,West,Apparel,2022-07-04,426.82,21,2.4,0.0486,Churned,406.08,2022,7,2022Q3,Sarah Smith
+CUST-1436,Patricia,Jackson,18,patricia.jackson@yahoo.com,(292) 913-2033,North,Beauty,2023-11-01,444.09,42,2.7,0.07,Active,413.0,2023,11,2023Q4,Patricia Jackson
+CUST-1217,Richard,Johnson,39,,(564) 111-8242,North,Apparel,2020-07-02,820.48,21,,0.1,Pending,738.43,2020,7,2020Q3,Richard Johnson
+CUST-1281,Jessica,Anderson,23,jessica.anderson@gmail.com,,West,Home,2021-03-09,0.0,8,3.8,0.19,Churned,0.0,2021,3,2021Q1,Jessica Anderson
+CUST-1290,Jessica,White,54,jessica.white@outlook.com,(731) 441-5833,South,Sports,2022-10-09,1344.29,32,,,,,2022,10,2022Q4,Jessica White
+CUST-1073,Patricia,Smith,,patricia.smith@yahoo.com,(825) 867-3622,North,Sports,,904.65,14,4.2,0.1,Active,814.18,,,,Patricia Smith
+CUST-1274,James,Anderson,58,james.anderson@gmail.com,(909) 700-5140,East,Home,2022-03-26,,45,1.4,0.29,,,2022,3,2022Q1,James Anderson
+CUST-1289,Joseph,Harris,57,,,Central,Home,,95.72,17,3.8,0.06,Inactive,89.98,,,,Joseph Harris
+CUST-1191,Mary,Jones,69,mary.jones@outlook.com,(655) 650-3334,West,Sports,,237.8,3,4.6,0.29,,168.84,,,,Mary Jones
+CUST-1402,Linda,Taylor,38,linda.taylor@hotmail.com,,South,Sports,2022-10-30,1832.53,49,1.4,0.02,Churned,1795.88,2022,10,2022Q4,Linda Taylor
+CUST-1231,William,Smith,70,,(907) 826-3337,West,Beauty,2024-05-28,1447.8,,1.8,0.19,Pending,1172.72,2024,5,2024Q2,William Smith
+CUST-1296,Robert,White,57,robert.white@outlook.com,(140) 703-4910,Central,Beauty,2022-05-31,11.28,19,1.6,0.5,Churned,5.64,2022,5,2022Q2,Robert White
+CUST-1334,Barbara,Miller,26,barbara.miller@gmail.com,(425) 762-7023,East,Electronics,2020-06-13,414.61,44,1.6,0.2,Pending,331.69,2020,6,2020Q2,Barbara Miller
+CUST-1464,Patricia,Garcia,44,,,North,Home,,0.0,1,1.6,0.11,Churned,0.0,,,,Patricia Garcia
+CUST-1221,James,Brown,30,,(531) 943-3750,West,Apparel,2023-12-12,400.21,18,1.8,0.3,Churned,280.15,2023,12,2023Q4,James Brown
+CUST-1210,Joseph,Harris,59,joseph.harris@yahoo.com,(376) 037-5482,South,Home,2024-01-04,1333.34,27,,,Pending,,2024,1,2024Q1,Joseph Harris
+CUST-1408,John,Jones,73,john.jones@gmail.com,(365) 346-0605,Central,Home,2023-10-07,1216.81,9,4.5,0.26,Churned,900.44,2023,10,2023Q4,John Jones
+CUST-1081,Patricia,Davis,,patricia.davis@outlook.com,(965) 827-1091,West,Electronics,,801.97,50,3.1,0.15,Churned,681.67,,,,Patricia Davis
+CUST-1347,Richard,Smith,32,richard.smith@yahoo.com,(135) 779-0833,North,Electronics,,,48,3.3,0.37,Pending,,,,,Richard Smith
+CUST-1398,Joseph,Moore,49,,(319) 100-9004,East,Electronics,,203.49,28,,0.45,Inactive,111.92,,,,Joseph Moore
+CUST-1266,Susan,Taylor,64,susan.taylor@company.org,(005) 342-4089,South,Home,,522.12,14,,0.2,Inactive,417.7,,,,Susan Taylor
+CUST-1432,Sarah,White,59,sarah.white@gmail.com,(309) 505-5605,East,Electronics,2020-07-15,1534.59,,4.2,0.12,Churned,1350.44,2020,7,2020Q3,Sarah White
+CUST-1064,Barbara,Wilson,,,(535) 560-9320,West,Sports,2023-04-11,597.43,,,0.24,Churned,454.05,2023,4,2023Q2,Barbara Wilson
+CUST-1062,David,Davis,60,david.davis@outlook.com,(892) 687-0568,South,Home,2022-04-16,375.92,15,3.2,0.07,Active,349.61,2022,4,2022Q2,David Davis
+CUST-1222,John,Jones,74,john.jones@outlook.com,,South,Electronics,2022-04-13,1041.41,,4.7,0.1,Inactive,937.27,2022,4,2022Q2,John Jones
+CUST-1433,Mary,Brown,60,mary.brown@hotmail.com,(456) 185-1744,East,Electronics,2021-08-06,195.22,,4.9,0.06,Active,183.51,2021,8,2021Q3,Mary Brown
+CUST-1479,Jennifer,Davis,21,jennifer.davis@outlook.com,,Central,Beauty,,1736.51,37,3.7,0.14,Inactive,1493.4,,,,Jennifer Davis
+CUST-1372,Richard,Jackson,26,richard.jackson@outlook.com,(647) 124-6335,North,Apparel,2024-03-19,,4,4.9,,Active,,2024,3,2024Q1,Richard Jackson
+CUST-1082,Robert,Taylor,37,robert.taylor@yahoo.com,(161) 799-0421,East,Electronics,2023-12-07,1906.5,47,,0.17,Inactive,1582.4,2023,12,2023Q4,Robert Taylor
+CUST-1009,Jennifer,White,57,jennifer.white@company.org,(124) 118-2449,East,Electronics,2021-02-20,509.73,41,,0.08,Active,468.95,2021,2,2021Q1,Jennifer White
+CUST-1301,Mary,Thomas,74,mary.thomas@yahoo.com,(835) 868-1225,West,Sports,2024-01-04,1527.59,42,1.7,0.33,Churned,1023.49,2024,1,2024Q1,Mary Thomas
+CUST-1250,Jennifer,Harris,,jennifer.harris@company.org,(675) 661-8443,,Apparel,2020-09-25,0.0,46,1.6,0.07,Churned,0.0,2020,9,2020Q3,Jennifer Harris
+CUST-1489,Barbara,Brown,69,barbara.brown@outlook.com,(620) 370-8782,Central,Electronics,2020-04-22,1321.94,17,2.5,,Inactive,,2020,4,2020Q2,Barbara Brown
+CUST-1380,Patricia,Davis,,patricia.davis@hotmail.com,(967) 379-4577,East,Beauty,2022-01-07,,,2.7,0.1,Active,,2022,1,2022Q1,Patricia Davis
+CUST-1097,Linda,Jones,67,linda.jones@hotmail.com,(137) 367-8508,South,Electronics,2023-12-24,1563.23,12,1.1,0.1,Inactive,1406.91,2023,12,2023Q4,Linda Jones
+CUST-1086,Linda,Williams,67,linda.williams@gmail.com,,East,Electronics,2020-07-04,615.39,,3.8,,Active,,2020,7,2020Q3,Linda Williams
+CUST-1157,Robert,Garcia,18,robert.garcia@gmail.com,(585) 424-9321,North,Home,2021-11-24,268.85,7,1.7,0.42,Pending,155.93,2021,11,2021Q4,Robert Garcia
+CUST-1303,Michael,Garcia,23,michael.garcia@gmail.com,(205) 698-1528,West,Home,,,9,2.5,0.39,Churned,,,,,Michael Garcia
+CUST-1394,Jennifer,Jones,,jennifer.jones@company.org,,South,Sports,2020-03-11,1515.42,47,4.7,0.08,Active,1394.19,2020,3,2020Q1,Jennifer Jones
+CUST-1122,David,White,32,david.white@gmail.com,,,Beauty,2022-12-24,,,3.1,0.0192,Pending,,2022,12,2022Q4,David White
+CUST-1468,William,Smith,42,william.smith@hotmail.com,,South,Beauty,2022-03-16,,19,,0.39,Active,,2022,3,2022Q1,William Smith
+CUST-1038,David,Garcia,51,david.garcia@outlook.com,,Central,Home,2023-07-10,1131.83,37,2.3,0.32,Churned,769.64,2023,7,2023Q3,David Garcia
+CUST-1440,Susan,Harris,49,susan.harris@company.org,,East,Electronics,2020-05-28,1952.1,48,2.0,0.1,Active,1756.89,2020,5,2020Q2,Susan Harris
+CUST-1374,David,White,,david.white@company.org,,Central,Sports,2023-09-12,1044.49,34,4.0,0.07,Pending,971.38,2023,9,2023Q3,David White
+CUST-1165,Joseph,Garcia,21,joseph.garcia@gmail.com,(767) 478-3667,North,Electronics,2022-06-09,1596.64,34,3.5,0.46,Churned,862.19,2022,6,2022Q2,Joseph Garcia
+CUST-1434,John,Davis,37,,(898) 484-1604,West,Electronics,2021-11-13,,1,4.2,0.1,Pending,,2021,11,2021Q4,John Davis
+CUST-1138,Susan,Davis,,susan.davis@yahoo.com,(782) 945-6511,West,Beauty,2020-03-30,72.23,3,3.1,0.18,Pending,59.23,2020,3,2020Q1,Susan Davis
+CUST-1027,John,Jackson,46,john.jackson@gmail.com,(045) 562-3869,,Apparel,,,10,,0.45,Pending,,,,,John Jackson
+CUST-1397,William,Moore,46,,,North,Apparel,2021-09-13,,17,1.9,0.25,Active,,2021,9,2021Q3,William Moore
+CUST-1329,Mary,Wilson,20,mary.wilson@gmail.com,(079) 772-7810,,Beauty,2023-12-31,362.05,8,2.3,0.43,Active,206.37,2023,12,2023Q4,Mary Wilson
+CUST-1401,Sarah,Jackson,23,sarah.jackson@yahoo.com,(577) 820-5829,West,Electronics,,1151.65,45,3.2,,,,,,,Sarah Jackson
+CUST-1441,Michael,Williams,57,,,East,Beauty,2020-07-23,466.37,45,3.2,0.49,Pending,237.85,2020,7,2020Q3,Michael Williams
+CUST-1203,Robert,Miller,38,,(616) 423-6103,East,Beauty,2022-04-04,1909.32,28,,0.1,Churned,1718.39,2022,4,2022Q2,Robert Miller
+CUST-1070,Richard,Taylor,45,richard.taylor@outlook.com,(375) 265-4793,Central,Electronics,2024-05-28,,12,,,Pending,,2024,5,2024Q2,Richard Taylor
+CUST-1016,James,Moore,23,james.moore@hotmail.com,,,Electronics,2022-08-21,113.65,5,4.8,0.08,Active,104.56,2022,8,2022Q3,James Moore
+CUST-1473,Mary,Johnson,41,mary.johnson@yahoo.com,(321) 551-3055,West,Home,2021-02-21,372.48,34,3.5,,Churned,,2021,2,2021Q1,Mary Johnson
+CUST-1435,Linda,Williams,29,linda.williams@gmail.com,(073) 228-3608,Central,Apparel,2024-02-03,483.44,25,1.5,0.29,Inactive,343.24,2024,2,2024Q1,Linda Williams
+CUST-1252,Richard,Wilson,18,richard.wilson@gmail.com,(830) 999-7419,North,Home,2023-08-13,259.22,35,4.3,0.03,Churned,251.44,2023,8,2023Q3,Richard Wilson
+CUST-1037,Robert,Moore,,robert.moore@outlook.com,(060) 715-9696,North,Home,,352.03,,2.0,0.2,Active,281.62,,,,Robert Moore
+CUST-1282,William,Anderson,18,william.anderson@gmail.com,(589) 552-9638,South,Home,,1604.65,41,3.1,0.4,Inactive,962.79,,,,William Anderson
+CUST-1469,Michael,Brown,28,michael.brown@outlook.com,,West,Home,2021-03-31,1565.55,33,1.1,0.48,Inactive,814.09,2021,3,2021Q1,Michael Brown
+CUST-1385,Sarah,Smith,,sarah.smith@yahoo.com,(807) 520-3447,Central,Electronics,2021-07-12,,40,2.5,0.02,Inactive,,2021,7,2021Q3,Sarah Smith
+CUST-1059,Sarah,Miller,51,sarah.miller@outlook.com,,West,Electronics,2022-06-23,,29,2.7,0.34,,,2022,6,2022Q2,Sarah Miller
+CUST-1201,William,Thomas,75,william.thomas@outlook.com,(625) 728-7032,East,Beauty,2020-03-14,,32,,0.43,Churned,,2020,3,2020Q1,William Thomas
+CUST-1108,Jessica,Johnson,70,jessica.johnson@company.org,(883) 755-0375,East,Home,2023-05-13,732.96,43,4.9,0.35,Churned,476.42,2023,5,2023Q2,Jessica Johnson
+CUST-1383,Mary,Taylor,75,,(415) 959-7752,Central,Sports,,312.51,40,2.9,0.45,Churned,171.88,,,,Mary Taylor
+CUST-1322,Richard,Jones,22,richard.jones@hotmail.com,(892) 196-3945,West,Electronics,2020-02-17,413.31,31,4.9,0.45,Inactive,227.32,2020,2,2020Q1,Richard Jones
+CUST-1496,Linda,Moore,37,linda.moore@outlook.com,(155) 945-0119,North,Home,2023-10-23,1378.03,,1.3,0.03,Active,1336.69,2023,10,2023Q4,Linda Moore
+CUST-1297,John,Anderson,48,john.anderson@hotmail.com,(144) 942-9659,West,Sports,2021-02-12,1113.02,,2.5,0.07,Active,1035.11,2021,2,2021Q1,John Anderson
+CUST-1093,Sarah,Smith,56,sarah.smith@gmail.com,(368) 844-4310,South,Electronics,2022-10-02,,41,,0.0146,Active,,2022,10,2022Q4,Sarah Smith
+CUST-1248,Patricia,Jones,,,(915) 668-6334,East,Home,2020-08-16,,37,3.9,0.09,Churned,,2020,8,2020Q3,Patricia Jones
+CUST-1360,Robert,Taylor,60,robert.taylor@gmail.com,(603) 202-0326,South,Home,,,26,2.1,0.33,Churned,,,,,Robert Taylor
+CUST-1300,William,White,45,william.white@yahoo.com,(328) 837-7441,East,Home,2023-09-29,1398.33,28,3.3,0.32,Active,950.86,2023,9,2023Q3,William White
+CUST-1148,Sarah,Jones,32,,,Central,Sports,2022-05-25,1219.78,26,,,Churned,,2022,5,2022Q2,Sarah Jones
+CUST-1470,James,Taylor,70,james.taylor@yahoo.com,(918) 911-7972,North,Home,2023-12-14,,14,2.8,0.05,Inactive,,2023,12,2023Q4,James Taylor
+CUST-1135,Mary,Taylor,21,mary.taylor@gmail.com,(234) 601-3673,South,Beauty,2024-02-14,1964.41,,4.0,0.24,Active,1492.95,2024,2,2024Q1,Mary Taylor
+CUST-1365,William,Wilson,,william.wilson@gmail.com,(739) 739-6417,,Electronics,2023-03-04,1742.08,7,1.4,0.29,Churned,1236.88,2023,3,2023Q1,William Wilson
+CUST-1075,David,White,,david.white@hotmail.com,(688) 767-6772,West,Sports,2024-06-17,556.96,30,,,,,2024,6,2024Q2,David White
+CUST-1421,Mary,Johnson,26,mary.johnson@yahoo.com,(268) 943-0120,West,Home,2024-05-30,1831.12,8,3.9,0.48,Churned,952.18,2024,5,2024Q2,Mary Johnson
+CUST-1475,Joseph,Thomas,67,joseph.thomas@gmail.com,(525) 482-4218,West,Home,,657.61,,3.2,0.27,Churned,480.06,,,,Joseph Thomas
+CUST-1223,James,Davis,33,james.davis@outlook.com,(107) 609-5431,North,Beauty,,1044.15,39,3.3,,Pending,,,,,James Davis
+CUST-1030,Susan,Williams,34,susan.williams@outlook.com,,North,Apparel,2021-03-29,933.89,8,1.5,,Pending,,2021,3,2021Q1,Susan Williams
+CUST-1306,Richard,Jones,53,,(553) 560-3319,South,Home,2024-03-10,1981.97,4,2.1,0.45,Active,1090.08,2024,3,2024Q1,Richard Jones
+CUST-1130,Patricia,Garcia,70,patricia.garcia@gmail.com,(545) 588-4506,East,Beauty,2023-10-23,1156.03,50,,0.19,,936.38,2023,10,2023Q4,Patricia Garcia
+CUST-1013,Joseph,White,68,joseph.white@outlook.com,,South,Electronics,2023-06-05,1773.41,25,,0.44,Churned,993.11,2023,6,2023Q2,Joseph White
+CUST-1293,William,Harris,68,william.harris@outlook.com,(401) 289-7432,South,Apparel,2020-12-07,915.88,28,1.7,0.18,Active,751.02,2020,12,2020Q4,William Harris
+CUST-1339,Richard,Williams,45,richard.williams@outlook.com,(161) 394-4988,East,Sports,2020-04-10,438.27,45,1.2,0.14,Churned,376.91,2020,4,2020Q2,Richard Williams
+CUST-1173,Jennifer,Johnson,36,jennifer.johnson@outlook.com,(701) 082-2078,North,Home,2021-04-26,658.68,21,,0.19,Inactive,533.53,2021,4,2021Q2,Jennifer Johnson
+CUST-1236,Joseph,Williams,63,,(209) 124-1862,West,Beauty,2020-01-23,722.59,44,4.3,0.36,Active,462.46,2020,1,2020Q1,Joseph Williams
+CUST-1338,Susan,Jackson,38,susan.jackson@company.org,(086) 321-8122,Central,Home,,,,1.3,0.1,Active,,,,,Susan Jackson
+CUST-1295,Robert,Thomas,33,robert.thomas@hotmail.com,,Central,Electronics,2022-03-11,1987.95,34,,0.17,Pending,1650.0,2022,3,2022Q1,Robert Thomas
+CUST-1272,Jennifer,Smith,27,jennifer.smith@gmail.com,,South,Electronics,2023-11-24,320.22,49,,,Pending,,2023,11,2023Q4,Jennifer Smith
+CUST-1288,William,Jackson,46,william.jackson@company.org,,East,Home,2022-12-16,,27,2.6,0.31,Inactive,,2022,12,2022Q4,William Jackson
+CUST-1005,Mary,Davis,,,(278) 248-9638,Central,Apparel,2022-03-28,1039.98,22,1.9,0.1,Churned,935.98,2022,3,2022Q1,Mary Davis
+CUST-1387,Joseph,Taylor,21,joseph.taylor@gmail.com,(106) 330-1658,Central,Electronics,2021-02-08,380.27,4,1.7,0.27,Active,277.6,2021,2,2021Q1,Joseph Taylor
+CUST-1324,David,Jones,62,david.jones@gmail.com,(387) 875-3577,North,Apparel,,857.15,1,2.8,0.0168,Inactive,842.75,,,,David Jones
+CUST-1145,William,Johnson,22,,(046) 368-1579,West,Home,,1125.77,34,1.1,,Active,,,,,William Johnson
+CUST-1280,Patricia,Johnson,44,patricia.johnson@company.org,,East,Electronics,2020-09-12,917.43,35,2.8,0.08,Active,844.04,2020,9,2020Q3,Patricia Johnson
+CUST-1055,Michael,Davis,32,michael.davis@yahoo.com,,West,Beauty,,1611.19,46,,0.14,Inactive,1385.62,,,,Michael Davis
+CUST-1196,Jessica,Harris,74,,(090) 034-8645,South,Apparel,2021-04-29,,17,4.4,0.16,Inactive,,2021,4,2021Q2,Jessica Harris
+CUST-1164,Barbara,Smith,23,barbara.smith@outlook.com,(944) 401-9292,North,Electronics,2020-12-25,480.03,3,4.7,0.5,Churned,240.02,2020,12,2020Q4,Barbara Smith
+CUST-1415,James,Harris,45,james.harris@outlook.com,,North,Apparel,2022-02-20,464.87,40,3.1,0.1,Active,418.38,2022,2,2022Q1,James Harris
+CUST-1151,Michael,Smith,18,michael.smith@hotmail.com,(097) 339-7767,South,Electronics,,,14,2.4,0.29,Churned,,,,,Michael Smith
+CUST-1261,Linda,Johnson,56,linda.johnson@outlook.com,,South,Sports,2021-05-21,1415.86,33,3.5,,Churned,,2021,5,2021Q2,Linda Johnson
+CUST-1416,Jennifer,Davis,28,jennifer.davis@gmail.com,(924) 876-2303,South,Electronics,2020-05-17,1568.46,36,4.7,0.43,Churned,894.02,2020,5,2020Q2,Jennifer Davis
+CUST-1277,Joseph,Wilson,65,joseph.wilson@company.org,(146) 296-1367,South,Home,,935.06,26,1.3,0.11,Inactive,832.2,,,,Joseph Wilson
+CUST-1205,Patricia,White,40,patricia.white@company.org,(722) 601-6459,Central,Apparel,2022-07-10,,14,1.4,0.06,Churned,,2022,7,2022Q3,Patricia White
+CUST-1235,Linda,Garcia,60,,(681) 511-8567,West,Apparel,2022-11-02,155.66,25,1.2,0.07,Pending,144.76,2022,11,2022Q4,Linda Garcia
+CUST-1232,James,Harris,32,,(845) 909-0225,South,Sports,2023-05-19,,5,2.3,0.15,Active,,2023,5,2023Q2,James Harris
+CUST-1363,Barbara,Miller,21,,,South,Beauty,,,10,4.0,0.16,Inactive,,,,,Barbara Miller
+CUST-1427,David,Garcia,34,david.garcia@outlook.com,(238) 974-3260,South,Home,2023-12-27,752.32,33,3.6,,Churned,,2023,12,2023Q4,David Garcia
+CUST-1238,James,Moore,42,james.moore@gmail.com,(495) 013-6497,South,Home,2024-06-08,,45,3.5,0.43,Active,,2024,6,2024Q2,James Moore
+CUST-1025,Robert,Williams,39,robert.williams@gmail.com,(499) 727-8755,West,Electronics,,1740.51,25,,,Inactive,,,,,Robert Williams
+CUST-1044,Joseph,Williams,56,joseph.williams@company.org,(246) 095-3962,West,Electronics,,1092.72,2,2.5,0.18,Churned,896.03,,,,Joseph Williams
+CUST-1310,James,Brown,,james.brown@hotmail.com,,West,Electronics,2021-07-20,1907.05,18,3.5,0.02,Inactive,1868.91,2021,7,2021Q3,James Brown
+CUST-1375,Jessica,Moore,23,jessica.moore@gmail.com,(796) 474-0803,West,Apparel,2023-04-18,1285.46,,,0.44,Inactive,719.86,2023,4,2023Q2,Jessica Moore
+CUST-1292,Mary,White,24,mary.white@hotmail.com,(362) 948-9786,Central,Electronics,,446.96,18,1.9,0.2,Inactive,357.57,,,,Mary White
+CUST-1498,Mary,Taylor,,mary.taylor@outlook.com,(577) 580-9745,South,Beauty,2022-11-03,270.4,,4.1,0.05,Active,256.88,2022,11,2022Q4,Mary Taylor
+CUST-1083,William,Williams,50,william.williams@company.org,(241) 913-8000,West,Apparel,,366.13,46,2.0,0.41,Inactive,216.02,,,,William Williams
+CUST-1167,Jennifer,Brown,36,jennifer.brown@gmail.com,,West,Electronics,2021-06-12,148.1,26,3.2,0.05,Active,140.7,2021,6,2021Q2,Jennifer Brown
+CUST-1430,William,Garcia,,william.garcia@yahoo.com,,Central,Home,,235.61,,1.5,0.04,,226.19,,,,William Garcia
+CUST-1400,William,Miller,,,,East,Home,2023-01-20,1804.62,21,3.3,0.38,Active,1118.86,2023,1,2023Q1,William Miller
+CUST-1125,Barbara,Johnson,46,barbara.johnson@company.org,,North,Electronics,2020-06-26,712.72,34,,0.17,Churned,591.56,2020,6,2020Q2,Barbara Johnson
+CUST-1455,Mary,Brown,75,mary.brown@company.org,(354) 378-8260,North,Sports,2022-02-05,116.27,45,5.0,,Inactive,,2022,2,2022Q1,Mary Brown
+CUST-1102,Jennifer,Garcia,26,jennifer.garcia@hotmail.com,(760) 083-5058,South,Electronics,2020-01-09,1755.2,33,2.2,0.1,Active,1579.68,2020,1,2020Q1,Jennifer Garcia
+CUST-1485,William,Williams,45,william.williams@gmail.com,(571) 290-1507,East,Home,2020-03-27,500.54,,4.8,0.2,,400.43,2020,3,2020Q1,William Williams
+CUST-1077,Patricia,Jones,35,patricia.jones@yahoo.com,(536) 729-4667,East,Sports,2024-04-23,,,4.5,0.49,Active,,2024,4,2024Q2,Patricia Jones
+CUST-1369,James,Anderson,72,james.anderson@hotmail.com,(893) 628-9696,South,Home,2022-01-15,735.38,35,4.2,0.46,Inactive,397.11,2022,1,2022Q1,James Anderson
+CUST-1267,Jessica,Thomas,23,,(239) 724-0422,Central,Electronics,2021-01-19,858.53,26,3.4,0.41,Active,506.53,2021,1,2021Q1,Jessica Thomas
+CUST-1113,Susan,Williams,29,susan.williams@company.org,(886) 153-3555,East,Home,2024-03-21,,1,4.6,0.48,Inactive,,2024,3,2024Q1,Susan Williams
+CUST-1492,Jessica,Brown,,jessica.brown@yahoo.com,(488) 356-5179,Central,Apparel,,1853.19,40,4.7,0.26,Inactive,1371.36,,,,Jessica Brown
+CUST-1318,Mary,Jackson,30,,,North,Home,2024-02-11,,47,3.0,0.02,Active,,2024,2,2024Q1,Mary Jackson
+CUST-1247,Richard,Anderson,,,(802) 714-8727,North,Apparel,2023-01-12,349.16,7,4.6,0.1,Inactive,314.24,2023,1,2023Q1,Richard Anderson
+CUST-1407,William,Harris,55,william.harris@gmail.com,(242) 605-0801,South,Beauty,2023-04-14,,31,2.9,0.1,Pending,,2023,4,2023Q2,William Harris
+CUST-1283,Richard,Wilson,38,richard.wilson@gmail.com,(920) 981-9602,West,Beauty,2024-05-11,1308.52,16,,0.31,Inactive,902.88,2024,5,2024Q2,Richard Wilson
+CUST-1111,Barbara,Jackson,19,barbara.jackson@gmail.com,(244) 204-3805,,Electronics,,1487.4,45,,0.16,Pending,1249.42,,,,Barbara Jackson
+CUST-1091,Sarah,Taylor,,sarah.taylor@hotmail.com,,East,Apparel,2023-06-06,217.18,5,4.5,0.32,Churned,147.68,2023,6,2023Q2,Sarah Taylor
+CUST-1206,Richard,Harris,,richard.harris@gmail.com,,South,Beauty,2024-06-05,608.83,2,,0.29,Pending,432.27,2024,6,2024Q2,Richard Harris
+CUST-1171,Robert,Taylor,55,robert.taylor@gmail.com,,North,Beauty,2023-07-18,323.93,1,3.4,0.4,Churned,194.36,2023,7,2023Q3,Robert Taylor
+CUST-1459,Patricia,Wilson,43,,(484) 002-7300,North,Beauty,2022-03-11,119.75,33,,0.43,Inactive,68.26,2022,3,2022Q1,Patricia Wilson
+CUST-1057,Barbara,Johnson,54,barbara.johnson@outlook.com,(887) 287-4315,South,Sports,2023-08-20,38.03,44,4.6,0.04,Churned,36.51,2023,8,2023Q3,Barbara Johnson
+CUST-1242,Susan,Harris,43,susan.harris@outlook.com,(916) 016-9236,West,Beauty,2024-03-19,982.36,42,,0.32,Inactive,668.0,2024,3,2024Q1,Susan Harris
+CUST-1088,Richard,Jackson,31,,(099) 934-7687,West,Beauty,2022-02-23,1288.88,35,2.9,0.28,Inactive,927.99,2022,2,2022Q1,Richard Jackson
+CUST-1098,Richard,Brown,41,,(798) 552-4140,,Electronics,,1298.29,27,4.6,0.0201,Pending,1272.19,,,,Richard Brown
+CUST-1117,Mary,White,36,mary.white@yahoo.com,(755) 231-4913,South,Electronics,2021-11-03,1389.98,,2.0,0.22,Inactive,1084.18,2021,11,2021Q4,Mary White
+CUST-1202,Barbara,Garcia,54,barbara.garcia@gmail.com,(926) 137-1504,,Apparel,,,43,3.6,,Churned,,,,,Barbara Garcia
+CUST-1442,Michael,Garcia,65,,(324) 707-3920,North,Apparel,2024-01-22,,28,2.5,0.09,Pending,,2024,1,2024Q1,Michael Garcia
+CUST-1443,John,Garcia,27,john.garcia@yahoo.com,(248) 889-9572,Central,Apparel,,855.52,18,,0.23,Active,658.75,,,,John Garcia
+CUST-1214,William,Harris,62,,(282) 772-8813,East,Sports,,744.97,27,1.2,0.5,Inactive,372.48,,,,William Harris
+CUST-1352,Sarah,Johnson,,sarah.johnson@company.org,,South,Sports,,,38,2.8,0.0323,Active,,,,,Sarah Johnson
+CUST-1311,Joseph,Taylor,,joseph.taylor@gmail.com,(580) 935-1187,East,Electronics,2021-04-30,749.01,42,2.3,0.2,Active,599.21,2021,4,2021Q2,Joseph Taylor
+CUST-1342,Jennifer,Moore,40,jennifer.moore@company.org,(515) 888-6367,,Apparel,,363.48,22,4.6,0.49,Churned,185.37,,,,Jennifer Moore
+CUST-1396,Richard,Smith,49,richard.smith@hotmail.com,(039) 033-9705,East,Apparel,,336.72,41,,0.38,Churned,208.77,,,,Richard Smith
+CUST-1226,Michael,Miller,30,michael.miller@hotmail.com,,West,Beauty,2020-03-27,17.36,40,4.2,0.41,Inactive,10.24,2020,3,2020Q1,Michael Miller
+CUST-1090,Sarah,Anderson,20,sarah.anderson@company.org,(870) 593-2525,,Home,2023-04-16,,24,1.4,0.0479,Churned,,2023,4,2023Q2,Sarah Anderson
+CUST-1359,Robert,Smith,48,robert.smith@company.org,(917) 793-2382,,Apparel,2020-06-17,571.78,17,3.8,0.26,Inactive,423.12,2020,6,2020Q2,Robert Smith
+CUST-1452,Robert,Smith,39,robert.smith@hotmail.com,(491) 609-3659,North,Sports,2020-04-28,151.12,50,1.9,0.42,Inactive,87.65,2020,4,2020Q2,Robert Smith
+CUST-1406,Jennifer,Jones,46,jennifer.jones@hotmail.com,(858) 167-0468,South,Electronics,,1332.76,,1.6,0.22,Active,1039.55,,,,Jennifer Jones
+CUST-1461,Sarah,Harris,28,sarah.harris@company.org,(406) 884-1333,Central,Electronics,2020-09-28,,26,,0.08,Pending,,2020,9,2020Q3,Sarah Harris
+CUST-1015,Robert,Miller,44,robert.miller@hotmail.com,,West,Electronics,2022-05-08,1096.8,15,2.3,0.08,Pending,1009.06,2022,5,2022Q2,Robert Miller
+CUST-1497,Richard,Miller,,richard.miller@yahoo.com,(945) 590-6700,West,Home,2023-08-26,280.41,12,4.5,0.28,Churned,201.9,2023,8,2023Q3,Richard Miller
+CUST-1320,Barbara,Wilson,74,barbara.wilson@outlook.com,(566) 766-4047,Central,Sports,2020-04-03,450.41,50,,0.0252,Inactive,439.06,2020,4,2020Q2,Barbara Wilson
+CUST-1121,Jessica,Smith,26,jessica.smith@yahoo.com,(092) 024-2869,West,Sports,,441.02,31,4.2,0.33,Active,295.48,,,,Jessica Smith
+CUST-1286,Richard,Brown,,richard.brown@hotmail.com,(769) 459-1966,,Sports,2022-02-04,1780.0,27,,0.21,Inactive,1406.2,2022,2,2022Q1,Richard Brown
+CUST-1043,Joseph,Thomas,21,joseph.thomas@yahoo.com,,South,Sports,2022-08-25,,2,3.1,0.15,Churned,,2022,8,2022Q3,Joseph Thomas
+CUST-1197,Mary,Wilson,,mary.wilson@outlook.com,(124) 815-6985,,Apparel,2024-04-09,375.64,1,3.3,0.36,Inactive,240.41,2024,4,2024Q2,Mary Wilson
+CUST-1034,Joseph,Moore,38,joseph.moore@outlook.com,(271) 111-6152,North,Apparel,2023-02-24,253.24,49,2.2,,Churned,,2023,2,2023Q1,Joseph Moore
+CUST-1251,James,Thomas,61,james.thomas@hotmail.com,(201) 572-0185,,Beauty,2020-10-31,246.42,,4.1,0.0285,Pending,239.4,2020,10,2020Q4,James Thomas
+CUST-1472,David,Jackson,38,david.jackson@hotmail.com,(442) 275-8548,East,Sports,2022-05-14,641.48,12,4.9,0.1,Active,577.33,2022,5,2022Q2,David Jackson
+CUST-1308,Linda,White,,linda.white@outlook.com,(641) 049-6706,East,Electronics,2021-04-04,1323.25,3,,0.13,Churned,1151.23,2021,4,2021Q2,Linda White
+CUST-1367,David,Moore,,david.moore@outlook.com,(835) 411-6597,South,Home,,976.03,24,,0.35,Active,634.42,,,,David Moore
+CUST-1379,Mary,Moore,36,mary.moore@yahoo.com,(570) 713-9848,East,Home,2021-10-12,139.61,47,1.6,0.0325,Active,135.07,2021,10,2021Q4,Mary Moore
+CUST-1410,Barbara,Davis,33,barbara.davis@outlook.com,(586) 449-6392,East,Beauty,2023-11-05,1110.28,34,,0.09,Inactive,1010.35,2023,11,2023Q4,Barbara Davis
+CUST-1291,Patricia,Jones,,patricia.jones@company.org,,East,Apparel,2024-03-05,1789.26,43,4.7,0.08,Active,1646.12,2024,3,2024Q1,Patricia Jones
+CUST-1017,Michael,White,28,,(241) 904-9663,Central,Electronics,2023-07-08,1547.24,8,3.1,0.32,Inactive,1052.12,2023,7,2023Q3,Michael White
+CUST-1159,Patricia,Moore,53,patricia.moore@company.org,(963) 938-2761,,Beauty,2023-11-22,1960.61,45,,0.06,Active,1842.97,2023,11,2023Q4,Patricia Moore
+CUST-1244,Richard,Anderson,70,,(686) 462-2522,South,Apparel,2022-10-26,1630.6,12,2.8,0.32,Pending,1108.81,2022,10,2022Q4,Richard Anderson
+CUST-1067,Linda,Miller,,,(902) 503-9261,North,Sports,,784.42,49,,,Inactive,,,,,Linda Miller
+CUST-1465,John,Moore,67,,(469) 218-2192,Central,Sports,,1119.48,16,,0.1,Inactive,1007.53,,,,John Moore
+CUST-1488,William,Johnson,,,(873) 137-9716,North,Sports,2024-03-15,1817.07,32,,0.38,Pending,1126.58,2024,3,2024Q1,William Johnson
+CUST-1120,William,Garcia,41,william.garcia@gmail.com,,North,Beauty,2022-06-19,1033.94,11,2.7,0.34,Inactive,682.4,2022,6,2022Q2,William Garcia
+CUST-1499,Susan,Davis,62,susan.davis@yahoo.com,(242) 767-7462,Central,Apparel,2022-03-10,361.99,,4.2,0.0,Churned,361.99,2022,3,2022Q1,Susan Davis
+CUST-1066,Jessica,Garcia,51,jessica.garcia@company.org,(546) 156-7933,North,Sports,2020-06-14,764.74,1,,,Pending,,2020,6,2020Q2,Jessica Garcia
+CUST-1239,Joseph,Moore,50,joseph.moore@gmail.com,(914) 363-9102,East,Electronics,2021-02-17,1287.66,29,2.3,0.0266,Inactive,1253.41,2021,2,2021Q1,Joseph Moore
+CUST-1010,James,Brown,,james.brown@company.org,,North,Apparel,2022-04-12,1852.27,,4.1,0.37,Inactive,1166.93,2022,4,2022Q2,James Brown
+CUST-1413,Jennifer,Williams,69,,(337) 922-3410,West,Home,,1700.68,6,4.0,0.19,Active,1377.55,,,,Jennifer Williams
+CUST-1019,James,Miller,64,james.miller@yahoo.com,(770) 143-6349,South,Electronics,2022-12-23,1494.41,18,,0.35,Inactive,971.37,2022,12,2022Q4,James Miller
+CUST-1154,John,Anderson,67,john.anderson@outlook.com,(990) 235-5770,North,Sports,,1078.57,,3.3,0.01,Inactive,1067.78,,,,John Anderson
+CUST-1366,Richard,Johnson,72,richard.johnson@company.org,,North,Home,,514.49,16,,0.1,Pending,463.04,,,,Richard Johnson
+CUST-1257,Jessica,Davis,37,jessica.davis@gmail.com,,North,Home,,281.49,,3.5,0.36,Active,180.15,,,,Jessica Davis
+CUST-1417,James,Johnson,28,james.johnson@yahoo.com,(959) 473-7213,West,Sports,2024-03-25,761.08,32,3.9,0.0308,Churned,737.64,2024,3,2024Q1,James Johnson
+CUST-1341,John,Harris,23,john.harris@company.org,(457) 702-9929,South,Home,2022-04-30,,,4.8,0.11,Churned,,2022,4,2022Q2,John Harris
+CUST-1305,David,Johnson,,david.johnson@gmail.com,(169) 918-7240,North,Electronics,2022-11-05,0.0,15,3.1,0.37,Inactive,0.0,2022,11,2022Q4,David Johnson
+CUST-1273,Barbara,Davis,35,barbara.davis@yahoo.com,(690) 362-8917,North,Electronics,,338.0,13,3.4,0.14,Inactive,290.68,,,,Barbara Davis
+CUST-1134,William,Anderson,,william.anderson@yahoo.com,(179) 749-7350,North,Electronics,2022-12-31,213.52,47,3.0,0.4,Active,128.11,2022,12,2022Q4,William Anderson
+CUST-1449,James,Davis,41,james.davis@gmail.com,,South,Beauty,2020-03-27,465.87,44,3.7,0.4,Active,279.52,2020,3,2020Q1,James Davis
+CUST-1254,Susan,Miller,33,,(329) 839-5429,South,Sports,2021-06-06,1808.28,17,1.3,0.35,Inactive,1175.38,2021,6,2021Q2,Susan Miller
+CUST-1271,Jessica,Davis,41,jessica.davis@gmail.com,,West,Beauty,2022-05-12,456.93,45,3.8,0.05,Active,434.08,2022,5,2022Q2,Jessica Davis
+CUST-1162,Robert,Williams,,,(927) 868-7653,North,Electronics,2020-01-16,1464.52,35,2.9,0.48,Churned,761.55,2020,1,2020Q1,Robert Williams
+CUST-1287,Michael,Thomas,67,michael.thomas@outlook.com,(537) 953-8164,,Home,2021-03-21,,43,4.0,0.1,Churned,,2021,3,2021Q1,Michael Thomas
+CUST-1487,Mary,Johnson,44,mary.johnson@outlook.com,(011) 079-7714,,Beauty,2023-09-03,1092.32,46,3.3,0.35,Inactive,710.01,2023,9,2023Q3,Mary Johnson
+CUST-1376,Jennifer,Thomas,,jennifer.thomas@yahoo.com,,East,Home,2020-01-10,1831.34,,1.6,0.13,Active,1593.27,2020,1,2020Q1,Jennifer Thomas
+CUST-1337,Joseph,Thomas,,,,Central,Beauty,2024-01-30,0.0,30,2.0,0.41,Inactive,0.0,2024,1,2024Q1,Joseph Thomas
+CUST-1002,William,Johnson,42,,(593) 103-4131,Central,Beauty,2023-07-25,716.99,44,3.1,0.13,Active,623.78,2023,7,2023Q3,William Johnson
+CUST-1225,Michael,Jones,40,michael.jones@company.org,(320) 024-9685,,Beauty,2023-01-13,624.26,1,,0.43,Active,355.83,2023,1,2023Q1,Michael Jones
+CUST-1208,Michael,Harris,32,,(724) 665-7293,West,Apparel,2020-06-25,406.97,,1.8,0.44,Inactive,227.9,2020,6,2020Q2,Michael Harris
+CUST-1118,David,Harris,40,david.harris@gmail.com,(914) 283-4110,Central,Sports,2023-04-06,1184.17,,4.1,0.39,Churned,722.34,2023,4,2023Q2,David Harris
+CUST-1471,Michael,Jackson,33,michael.jackson@outlook.com,(942) 141-0527,East,Home,2020-09-06,,49,1.9,0.1,Active,,2020,9,2020Q3,Michael Jackson
+CUST-1390,Jennifer,Jones,31,jennifer.jones@hotmail.com,(530) 762-4843,North,Electronics,2024-01-22,,4,3.8,0.26,Inactive,,2024,1,2024Q1,Jennifer Jones
+CUST-1399,Michael,Brown,29,michael.brown@yahoo.com,(984) 409-7123,North,Beauty,2022-02-11,870.65,1,4.8,0.36,Active,557.22,2022,2,2022Q1,Michael Brown
+CUST-1265,Richard,Moore,31,richard.moore@company.org,(087) 884-4344,East,Electronics,2021-04-03,,,4.9,0.06,Churned,,2021,4,2021Q2,Richard Moore
+CUST-1275,Mary,Anderson,61,,(332) 288-9857,Central,Sports,,867.49,25,4.8,0.05,Active,824.12,,,,Mary Anderson
+CUST-1071,Jessica,Harris,33,,,,Sports,2022-01-06,1829.66,43,3.3,0.0233,Active,1787.03,2022,1,2022Q1,Jessica Harris
+CUST-1129,David,Thomas,45,david.thomas@outlook.com,(647) 292-9314,South,Beauty,2022-02-19,,12,3.1,0.13,,,2022,2,2022Q1,David Thomas
+CUST-1099,Barbara,Wilson,72,barbara.wilson@yahoo.com,(896) 910-8589,,Apparel,2023-11-02,679.2,18,,0.4,Inactive,407.52,2023,11,2023Q4,Barbara Wilson
+CUST-1405,Mary,Wilson,62,mary.wilson@hotmail.com,(204) 956-1213,South,Home,2020-01-12,1615.54,3,3.3,0.4,Churned,969.32,2020,1,2020Q1,Mary Wilson
+CUST-1022,John,Davis,45,,(210) 249-9471,East,Sports,,1005.94,,1.1,0.43,Inactive,573.39,,,,John Davis
+CUST-1194,Jessica,Wilson,34,jessica.wilson@yahoo.com,(303) 477-8660,West,Electronics,2020-10-06,1609.04,,4.4,0.43,Active,917.15,2020,10,2020Q4,Jessica Wilson
+CUST-1006,John,Davis,31,john.davis@company.org,,West,Electronics,2020-04-20,1459.15,13,,0.1,Pending,1313.24,2020,4,2020Q2,John Davis
+CUST-1456,Joseph,Wilson,43,,(699) 648-9971,North,Beauty,2023-01-01,1277.19,37,,0.1,,1149.47,2023,1,2023Q1,Joseph Wilson
+CUST-1314,David,Brown,,david.brown@company.org,(327) 021-6487,West,Home,2020-03-10,342.2,,2.6,0.1,Active,307.98,2020,3,2020Q1,David Brown
+CUST-1136,Mary,Miller,58,,(916) 300-9792,North,Home,2021-05-24,,49,1.6,0.24,Churned,,2021,5,2021Q2,Mary Miller
+CUST-1355,Barbara,Smith,19,barbara.smith@hotmail.com,(395) 873-9592,East,Electronics,2021-02-26,0.0,50,4.5,,Inactive,,2021,2,2021Q1,Barbara Smith
+CUST-1346,Joseph,Anderson,27,joseph.anderson@hotmail.com,(303) 942-9045,East,Sports,2022-11-24,1801.01,,2.5,0.44,Inactive,1008.57,2022,11,2022Q4,Joseph Anderson
+CUST-1486,James,Jackson,52,james.jackson@hotmail.com,,West,Home,2024-05-10,,,1.3,0.42,Active,,2024,5,2024Q2,James Jackson
+CUST-1328,Michael,Garcia,71,michael.garcia@hotmail.com,(418) 652-0575,South,Electronics,2023-02-20,366.22,29,2.2,0.13,Churned,318.61,2023,2,2023Q1,Michael Garcia
+CUST-1199,Jessica,White,32,jessica.white@outlook.com,(762) 639-3436,,Home,2020-10-25,,24,1.0,0.35,Active,,2020,10,2020Q4,Jessica White
+CUST-1481,Robert,Taylor,,robert.taylor@yahoo.com,(936) 653-8027,,Sports,2020-07-31,571.27,36,4.7,0.16,Active,479.87,2020,7,2020Q3,Robert Taylor
+CUST-1204,Sarah,Wilson,,sarah.wilson@company.org,(610) 857-3278,South,Sports,2022-08-16,,,2.2,0.02,Pending,,2022,8,2022Q3,Sarah Wilson
+CUST-1068,Richard,Taylor,68,richard.taylor@outlook.com,(662) 961-9431,East,Electronics,2022-02-17,640.19,20,1.3,0.26,Active,473.74,2022,2,2022Q1,Richard Taylor
+CUST-1224,John,Jones,21,john.jones@hotmail.com,,,Electronics,2023-07-01,933.78,7,3.1,0.01,Pending,924.44,2023,7,2023Q3,John Jones
+CUST-1128,Susan,Taylor,,susan.taylor@company.org,(392) 086-7808,South,Home,2023-11-06,249.53,1,,0.09,Churned,227.07,2023,11,2023Q4,Susan Taylor
+CUST-1144,Linda,Miller,66,linda.miller@gmail.com,(924) 051-4770,,Electronics,2023-01-06,1051.3,,3.3,0.0214,Pending,1028.8,2023,1,2023Q1,Linda Miller
+CUST-1327,Richard,Taylor,69,richard.taylor@hotmail.com,(033) 192-2270,South,Sports,2020-04-16,884.98,33,2.5,0.16,Pending,743.38,2020,4,2020Q2,Richard Taylor
+CUST-1445,Robert,White,64,robert.white@outlook.com,(450) 000-0015,Central,Beauty,2023-07-28,,29,,0.01,Inactive,,2023,7,2023Q3,Robert White
+CUST-1140,Jennifer,Moore,60,jennifer.moore@company.org,(558) 556-6593,North,Apparel,,515.64,26,,0.0,Churned,515.64,,,,Jennifer Moore
+CUST-1219,Jennifer,Davis,53,,,West,Beauty,,569.81,5,4.3,0.44,Active,319.09,,,,Jennifer Davis
+CUST-1419,Sarah,Moore,41,,(321) 450-5766,South,Apparel,2021-12-27,0.0,5,1.7,0.36,,0.0,2021,12,2021Q4,Sarah Moore
+CUST-1331,Jennifer,Williams,,,(357) 134-3240,East,Apparel,2020-12-30,637.93,13,2.1,0.17,Pending,529.48,2020,12,2020Q4,Jennifer Williams
+CUST-1158,Barbara,Taylor,66,,,North,Sports,2022-03-13,,30,2.4,0.38,Active,,2022,3,2022Q1,Barbara Taylor
+CUST-1095,John,Moore,25,john.moore@yahoo.com,,North,Beauty,2020-05-17,800.74,,3.4,0.07,Churned,744.69,2020,5,2020Q2,John Moore
+CUST-1256,Barbara,Wilson,75,barbara.wilson@hotmail.com,(889) 679-2408,South,Beauty,2020-10-19,542.07,24,2.7,0.18,Churned,444.5,2020,10,2020Q4,Barbara Wilson
+CUST-1080,Robert,Jackson,73,robert.jackson@gmail.com,(196) 565-2341,Central,Sports,2023-05-13,0.0,20,4.0,0.45,Inactive,0.0,2023,5,2023Q2,Robert Jackson
+CUST-1132,John,Brown,23,john.brown@yahoo.com,,,Beauty,2023-01-12,278.88,38,4.5,0.27,Churned,203.58,2023,1,2023Q1,John Brown
+CUST-1227,Susan,Smith,27,,,,Electronics,2021-05-18,360.39,44,4.7,,Inactive,,2021,5,2021Q2,Susan Smith
+CUST-1040,Susan,Anderson,67,,(515) 186-4492,North,Apparel,,627.36,9,,0.34,Churned,414.06,,,,Susan Anderson
+CUST-1131,Robert,Garcia,58,robert.garcia@gmail.com,(535) 544-9647,North,Apparel,2022-12-02,375.93,43,,0.24,Active,285.71,2022,12,2022Q4,Robert Garcia
+CUST-1190,Mary,Jackson,,mary.jackson@hotmail.com,(028) 427-6246,West,Apparel,2023-03-11,1373.89,11,3.4,0.38,Pending,851.81,2023,3,2023Q1,Mary Jackson
+CUST-1495,Jessica,Moore,,,(249) 898-0880,East,Sports,2023-02-02,168.44,7,,0.27,Active,122.96,2023,2,2023Q1,Jessica Moore
+CUST-1482,Richard,Jones,,richard.jones@outlook.com,(103) 995-2970,East,Beauty,2022-07-18,389.61,35,,0.44,Active,218.18,2022,7,2022Q3,Richard Jones
+CUST-1249,Susan,Jones,24,susan.jones@hotmail.com,(437) 729-4209,West,Electronics,2023-11-11,1696.86,14,,0.47,Inactive,899.34,2023,11,2023Q4,Susan Jones
+CUST-1039,Susan,Williams,46,susan.williams@outlook.com,(199) 867-9807,North,Sports,2021-10-20,310.21,,1.7,0.22,Churned,241.96,2021,10,2021Q4,Susan Williams
+CUST-1243,Robert,Wilson,61,robert.wilson@company.org,(201) 166-9183,West,Beauty,2022-05-24,,38,,0.41,Active,,2022,5,2022Q2,Robert Wilson
+CUST-1373,Susan,Williams,58,susan.williams@company.org,,East,Apparel,2022-06-30,1871.23,8,2.4,0.45,Active,1029.18,2022,6,2022Q2,Susan Williams
+CUST-1354,Sarah,Anderson,58,sarah.anderson@company.org,(818) 281-9793,,Sports,2022-06-01,1779.82,22,2.8,0.47,Inactive,943.3,2022,6,2022Q2,Sarah Anderson
+CUST-1454,Michael,Johnson,41,michael.johnson@company.org,,West,Home,2021-12-29,1023.06,32,3.6,0.26,Churned,757.06,2021,12,2021Q4,Michael Johnson
+CUST-1139,Michael,Harris,69,,(094) 801-4138,Central,Home,2021-04-18,394.31,12,4.1,0.35,Active,256.3,2021,4,2021Q2,Michael Harris
+CUST-1023,William,Johnson,,william.johnson@yahoo.com,(671) 756-5512,East,Electronics,2022-10-11,806.9,6,4.5,0.43,Pending,459.93,2022,10,2022Q4,William Johnson
+CUST-1160,Patricia,White,43,,(657) 013-2902,,Apparel,2021-08-19,,20,3.9,0.29,Pending,,2021,8,2021Q3,Patricia White
+CUST-1395,Susan,Thomas,44,susan.thomas@hotmail.com,(086) 628-1372,North,Electronics,2021-06-18,1293.07,45,,0.07,Inactive,1202.56,2021,6,2021Q2,Susan Thomas
+CUST-1371,Jessica,Jones,60,jessica.jones@outlook.com,(986) 289-5090,South,Apparel,2024-05-05,1064.25,,3.6,0.04,Active,1021.68,2024,5,2024Q2,Jessica Jones
+CUST-1026,Robert,Harris,50,,(718) 702-6217,,Beauty,2023-11-19,0.0,,4.5,,Pending,,2023,11,2023Q4,Robert Harris
+CUST-1184,Robert,Thomas,35,robert.thomas@outlook.com,,North,Electronics,2023-11-03,1398.96,,2.1,0.46,,755.44,2023,11,2023Q4,Robert Thomas
+CUST-1241,Joseph,Miller,23,joseph.miller@yahoo.com,(689) 627-0661,West,Electronics,2020-11-08,522.01,25,1.5,0.09,Inactive,475.03,2020,11,2020Q4,Joseph Miller
+CUST-1146,William,Johnson,,william.johnson@outlook.com,(562) 168-9363,South,Electronics,2021-10-01,1089.05,35,,0.22,Inactive,849.46,2021,10,2021Q4,William Johnson
+CUST-1453,Jessica,Miller,31,jessica.miller@yahoo.com,(745) 561-1404,West,Home,,1264.65,,3.1,,Active,,,,,Jessica Miller
+CUST-1422,David,Taylor,60,,(330) 674-5847,South,Home,2023-04-26,522.71,,4.7,0.21,Active,412.94,2023,4,2023Q2,David Taylor
+CUST-1315,Patricia,Johnson,46,patricia.johnson@hotmail.com,(722) 981-2099,East,Sports,2022-07-17,361.68,50,1.2,0.25,Inactive,271.26,2022,7,2022Q3,Patricia Johnson
+CUST-1362,James,Miller,54,james.miller@company.org,,Central,Home,,,19,,0.0,Pending,,,,,James Miller
+CUST-1079,Barbara,Davis,63,barbara.davis@hotmail.com,(938) 700-5162,South,Beauty,2022-02-23,,9,1.6,0.33,Churned,,2022,2,2022Q1,Barbara Davis
+CUST-1321,David,Thomas,59,david.thomas@outlook.com,(286) 342-5563,East,Apparel,,1512.69,32,1.9,0.0149,Active,1490.15,,,,David Thomas
+CUST-1462,James,Moore,66,james.moore@company.org,(527) 789-5613,South,Home,2023-09-29,,38,3.0,0.14,Inactive,,2023,9,2023Q3,James Moore
+CUST-1233,Jennifer,Johnson,19,jennifer.johnson@hotmail.com,,South,Electronics,2022-04-21,230.38,5,2.2,0.08,Inactive,211.95,2022,4,2022Q2,Jennifer Johnson
+CUST-1431,Richard,Miller,,,(112) 252-8837,West,Beauty,2022-03-08,1029.72,13,4.0,,Churned,,2022,3,2022Q1,Richard Miller
+CUST-1053,David,Harris,,david.harris@yahoo.com,(952) 694-9588,,Electronics,2023-02-26,43.11,27,,0.39,Churned,26.3,2023,2,2023Q1,David Harris
+CUST-1035,Susan,Thomas,,susan.thomas@company.org,(998) 094-0244,Central,Apparel,2021-01-06,807.56,2,2.7,0.36,Pending,516.84,2021,1,2021Q1,Susan Thomas
+CUST-1335,Richard,White,42,richard.white@yahoo.com,(546) 968-1579,West,Electronics,2023-05-31,,40,1.9,0.15,Churned,,2023,5,2023Q2,Richard White
+CUST-1377,Barbara,Miller,62,barbara.miller@hotmail.com,(374) 906-0723,,Beauty,,982.19,48,,0.13,Pending,854.51,,,,Barbara Miller
+CUST-1185,Linda,Miller,,,(075) 452-7985,North,Home,2020-02-28,1715.06,9,,0.0143,Active,1690.53,2020,2,2020Q1,Linda Miller
+CUST-1312,Barbara,Smith,,barbara.smith@company.org,(935) 889-5369,Central,Beauty,2020-11-03,,15,3.9,0.44,Churned,,2020,11,2020Q4,Barbara Smith
+CUST-1424,James,Jones,,james.jones@yahoo.com,(072) 024-5591,South,Apparel,2021-09-26,1992.67,,4.3,0.15,Pending,1693.77,2021,9,2021Q3,James Jones
+CUST-1326,James,Anderson,62,james.anderson@outlook.com,(979) 215-8350,,Apparel,2022-05-22,,36,3.4,0.09,Active,,2022,5,2022Q2,James Anderson
+CUST-1188,Jessica,Miller,61,jessica.miller@hotmail.com,(678) 112-6691,East,Beauty,2021-02-11,1689.62,28,,0.47,Churned,895.5,2021,2,2021Q1,Jessica Miller
+CUST-1285,James,Garcia,25,james.garcia@company.org,(823) 513-0523,West,Home,2020-09-16,406.48,42,4.8,0.1,,365.83,2020,9,2020Q3,James Garcia
+CUST-1392,Linda,Davis,,linda.davis@outlook.com,(162) 951-8779,South,Beauty,2022-03-08,0.0,4,2.3,0.07,Active,0.0,2022,3,2022Q1,Linda Davis
+CUST-1166,William,Brown,47,,(852) 580-0106,Central,Beauty,2023-11-04,1453.25,40,4.8,0.06,Inactive,1366.05,2023,11,2023Q4,William Brown
+CUST-1437,Susan,Taylor,60,susan.taylor@hotmail.com,(236) 533-7746,West,Electronics,2022-06-06,1564.97,34,1.6,0.01,Inactive,1549.32,2022,6,2022Q2,Susan Taylor
+CUST-1299,Sarah,Taylor,65,sarah.taylor@gmail.com,(828) 723-2440,West,Electronics,2021-02-15,314.51,16,2.8,,,,2021,2,2021Q1,Sarah Taylor
+CUST-1024,Susan,Harris,31,susan.harris@outlook.com,(710) 932-4808,East,Home,,,19,4.9,0.19,Pending,,,,,Susan Harris
+CUST-1230,Joseph,White,41,joseph.white@hotmail.com,,East,Beauty,2021-04-11,726.87,44,4.4,0.07,Churned,675.99,2021,4,2021Q2,Joseph White
+CUST-1348,Linda,Davis,20,linda.davis@outlook.com,(312) 840-3339,North,Sports,,111.65,31,1.4,0.15,Inactive,94.9,,,,Linda Davis
+CUST-1467,James,White,,james.white@gmail.com,(779) 876-8299,,Sports,,267.68,48,3.7,0.34,Inactive,176.67,,,,James White
+CUST-1183,Barbara,Harris,32,barbara.harris@yahoo.com,,North,Home,2020-05-16,0.0,41,3.9,0.29,,0.0,2020,5,2020Q2,Barbara Harris
+CUST-1344,Joseph,Brown,73,joseph.brown@gmail.com,(068) 761-6481,East,Home,2022-12-29,,47,,0.05,,,2022,12,2022Q4,Joseph Brown
+CUST-1042,Joseph,Davis,,joseph.davis@yahoo.com,(977) 468-8623,East,Electronics,2021-05-27,1749.49,,2.1,0.22,Active,1364.6,2021,5,2021Q2,Joseph Davis
+CUST-1357,Joseph,Smith,69,joseph.smith@gmail.com,(416) 431-6704,Central,Apparel,2021-05-24,264.62,49,,0.21,Churned,209.05,2021,5,2021Q2,Joseph Smith
+CUST-1237,Barbara,White,21,barbara.white@yahoo.com,,South,Sports,2020-07-16,,21,4.7,0.12,Inactive,,2020,7,2020Q3,Barbara White
+CUST-1477,Michael,Taylor,35,michael.taylor@hotmail.com,(732) 643-0954,South,Sports,2024-05-06,1452.81,38,2.8,0.33,Active,973.38,2024,5,2024Q2,Michael Taylor
+CUST-1351,David,White,54,,(606) 527-4033,Central,Sports,2022-02-03,1583.93,13,4.4,0.16,Pending,1330.5,2022,2,2022Q1,David White
+CUST-1076,Mary,White,45,mary.white@yahoo.com,,Central,Apparel,2023-06-03,287.08,4,3.2,0.1,Churned,258.37,2023,6,2023Q2,Mary White
+CUST-1032,Michael,Davis,68,michael.davis@yahoo.com,(842) 102-0539,Central,Sports,2021-06-27,847.71,29,2.8,0.36,Active,542.53,2021,6,2021Q2,Michael Davis
+CUST-1447,William,Jones,54,,(835) 505-4296,East,Electronics,2020-03-21,0.0,36,,0.26,Churned,0.0,2020,3,2020Q1,William Jones
+CUST-1448,Mary,Brown,71,,(044) 287-7383,Central,Beauty,2021-01-19,805.42,10,3.9,0.33,Inactive,539.63,2021,1,2021Q1,Mary Brown
+CUST-1350,Jennifer,Miller,31,,,East,Apparel,2020-11-19,658.11,39,2.9,0.07,Inactive,612.04,2020,11,2020Q4,Jennifer Miller
+CUST-1046,Richard,Taylor,62,richard.taylor@company.org,(161) 692-8451,East,Sports,2021-08-28,1438.15,29,,0.04,Pending,1380.62,2021,8,2021Q3,Richard Taylor
+CUST-1484,Susan,Moore,,susan.moore@outlook.com,,Central,Electronics,2020-10-07,15.44,8,1.8,0.21,Active,12.2,2020,10,2020Q4,Susan Moore
+CUST-1229,Susan,Harris,29,susan.harris@company.org,,North,Electronics,2022-03-21,,24,2.2,0.02,Active,,2022,3,2022Q1,Susan Harris
+CUST-1109,Robert,Jackson,57,robert.jackson@hotmail.com,(351) 609-1779,South,Beauty,2022-10-18,,,1.7,0.33,Churned,,2022,10,2022Q4,Robert Jackson
+CUST-1106,Jennifer,Brown,72,jennifer.brown@company.org,(972) 965-9027,Central,Beauty,2022-04-22,530.61,44,,0.26,Churned,392.65,2022,4,2022Q2,Jennifer Brown
+CUST-1150,Michael,White,38,michael.white@gmail.com,(751) 868-9268,North,Home,2020-12-15,0.0,12,2.2,0.31,Inactive,0.0,2020,12,2020Q4,Michael White
+CUST-1182,John,Miller,69,john.miller@hotmail.com,(629) 912-3478,Central,Beauty,2023-04-24,824.83,36,1.8,0.25,Active,618.62,2023,4,2023Q2,John Miller
+CUST-1110,Richard,Jackson,,richard.jackson@outlook.com,(226) 984-8583,,Home,2024-01-03,1843.17,12,4.0,0.47,Active,976.88,2024,1,2024Q1,Richard Jackson
+CUST-1420,Michael,Thomas,43,michael.thomas@hotmail.com,(545) 089-1776,West,Beauty,2024-05-15,,25,,0.05,Churned,,2024,5,2024Q2,Michael Thomas
+CUST-1123,Richard,Thomas,45,,(149) 864-3009,Central,Apparel,2020-01-15,1378.66,10,4.4,0.14,Inactive,1185.65,2020,1,2020Q1,Richard Thomas
+CUST-1284,Patricia,Brown,24,patricia.brown@yahoo.com,(753) 617-0617,South,Beauty,,1270.77,20,3.5,,Churned,,,,,Patricia Brown
+CUST-1105,John,Williams,59,john.williams@outlook.com,(012) 045-5611,East,Apparel,2020-10-10,1790.11,47,2.6,0.044,Active,1711.35,2020,10,2020Q4,John Williams
+CUST-1061,Jessica,Moore,47,,(106) 903-3119,North,Electronics,2023-10-08,98.03,,,0.29,,69.6,2023,10,2023Q4,Jessica Moore
+CUST-1147,Jennifer,Taylor,,jennifer.taylor@yahoo.com,(566) 474-2312,North,Beauty,2023-06-07,1138.42,44,1.5,0.32,Pending,774.13,2023,6,2023Q2,Jennifer Taylor
+CUST-1084,Mary,Garcia,,,(451) 870-5349,South,Electronics,2021-05-11,1944.0,,4.7,0.32,Active,1321.92,2021,5,2021Q2,Mary Garcia
+CUST-1316,Richard,Taylor,20,richard.taylor@outlook.com,(951) 542-1447,South,Electronics,,526.26,15,3.2,0.1,Inactive,473.63,,,,Richard Taylor
+CUST-1451,Patricia,Johnson,33,patricia.johnson@yahoo.com,(265) 306-0119,North,Electronics,2021-11-01,1921.87,,,0.29,Active,1364.53,2021,11,2021Q4,Patricia Johnson
+CUST-1382,Jessica,Johnson,,,(627) 036-9249,East,Sports,2023-03-23,639.82,,3.1,0.05,Churned,607.83,2023,3,2023Q1,Jessica Johnson
+CUST-1423,Barbara,Williams,,,(066) 626-7055,Central,Apparel,,798.73,16,1.6,0.0133,Inactive,788.11,,,,Barbara Williams
+CUST-1478,Sarah,Brown,63,,(832) 201-2560,Central,Sports,2020-03-18,,30,2.4,0.35,Pending,,2020,3,2020Q1,Sarah Brown
+CUST-1228,Jessica,Williams,74,jessica.williams@yahoo.com,,South,Beauty,2021-11-02,0.0,,4.1,0.1,Active,0.0,2021,11,2021Q4,Jessica Williams
+CUST-1490,Joseph,Jones,46,joseph.jones@company.org,(948) 018-6448,West,Sports,,1768.05,15,2.8,0.41,Inactive,1043.15,,,,Joseph Jones
+CUST-1446,Richard,Brown,66,richard.brown@gmail.com,,North,Sports,2021-08-14,94.5,28,1.0,0.17,Active,78.44,2021,8,2021Q3,Richard Brown
+CUST-1152,John,Johnson,29,john.johnson@company.org,(998) 279-5014,East,Home,2022-02-15,1688.19,8,2.7,,,,2022,2,2022Q1,John Johnson
+CUST-1001,Patricia,Smith,32,patricia.smith@company.org,(600) 133-8908,West,Home,2023-12-07,0.0,49,1.6,,Inactive,,2023,12,2023Q4,Patricia Smith
+CUST-1268,Mary,Jones,,mary.jones@company.org,(018) 513-2797,North,Sports,2022-09-07,1091.62,,1.4,0.0,Inactive,1091.62,2022,9,2022Q3,Mary Jones
+CUST-1491,Sarah,Taylor,,sarah.taylor@hotmail.com,(496) 112-8794,West,Beauty,,309.37,,1.2,0.0203,Churned,303.09,,,,Sarah Taylor
+CUST-1458,James,Anderson,,james.anderson@company.org,(508) 269-5826,West,Home,2023-02-01,,14,3.7,0.1,Active,,2023,2,2023Q1,James Anderson
+CUST-1089,James,Taylor,19,james.taylor@hotmail.com,,East,Sports,2024-06-21,1680.05,38,3.8,,Active,,2024,6,2024Q2,James Taylor
+CUST-1078,John,Moore,70,,(589) 297-5001,East,Apparel,2020-11-19,,,1.4,0.33,Inactive,,2020,11,2020Q4,John Moore
+CUST-1269,Richard,Jones,32,richard.jones@gmail.com,,,Apparel,2023-05-23,1065.66,,4.3,,Churned,,2023,5,2023Q2,Richard Jones
+CUST-1418,Richard,Wilson,,,(319) 541-9666,Central,Beauty,2021-10-06,41.92,10,3.6,0.01,Active,41.5,2021,10,2021Q4,Richard Wilson
+CUST-1124,Jessica,Harris,53,jessica.harris@outlook.com,,Central,Home,2023-06-11,1929.49,10,1.3,,Active,,2023,6,2023Q2,Jessica Harris
+CUST-1298,Susan,White,,susan.white@hotmail.com,(806) 129-4398,Central,Home,,116.54,43,1.3,,Active,,,,,Susan White
+CUST-1370,David,Brown,64,,(374) 907-9779,,Home,2020-12-16,1122.4,46,4.8,0.45,Active,617.32,2020,12,2020Q4,David Brown
+CUST-1096,Patricia,Brown,,,(467) 997-0246,East,Home,2023-10-26,1780.25,48,2.4,0.42,Active,1032.54,2023,10,2023Q4,Patricia Brown
+CUST-1012,William,Johnson,51,william.johnson@yahoo.com,(159) 514-8465,East,Home,2023-02-09,1333.21,12,4.3,0.39,Churned,813.26,2023,2,2023Q1,William Johnson
+CUST-1332,Jennifer,Johnson,27,jennifer.johnson@hotmail.com,(435) 884-1834,West,Beauty,2020-03-05,1265.92,21,4.6,0.18,Churned,1038.05,2020,3,2020Q1,Jennifer Johnson
+CUST-1429,Joseph,Davis,,joseph.davis@outlook.com,(860) 849-0793,South,Electronics,,1852.0,12,2.7,,Churned,,,,,Joseph Davis
+CUST-1258,Linda,Johnson,,linda.johnson@yahoo.com,,,Sports,,1717.03,17,,0.32,Pending,1167.58,,,,Linda Johnson
+CUST-1220,David,Taylor,35,david.taylor@outlook.com,(795) 020-9700,,Home,2023-11-27,1080.88,5,1.5,,Churned,,2023,11,2023Q4,David Taylor
+CUST-1438,Joseph,Thomas,46,,(642) 737-2037,East,Beauty,2023-02-03,297.94,17,4.2,0.28,,214.52,2023,2,2023Q1,Joseph Thomas
+CUST-1253,Patricia,Miller,73,patricia.miller@gmail.com,(510) 293-2184,East,Electronics,2020-09-12,,43,4.6,0.07,,,2020,9,2020Q3,Patricia Miller
+CUST-1353,James,Jones,,james.jones@hotmail.com,(325) 737-5534,North,Sports,2020-02-17,827.45,,1.1,0.0419,Inactive,792.78,2020,2,2020Q1,James Jones
+CUST-1141,David,Smith,24,david.smith@yahoo.com,(593) 344-1969,North,Sports,2024-01-21,354.08,37,2.2,0.04,Churned,339.92,2024,1,2024Q1,David Smith
+CUST-1262,Jessica,Smith,23,jessica.smith@company.org,(335) 670-8604,East,Apparel,2021-07-28,501.47,1,2.9,0.09,Inactive,456.34,2021,7,2021Q3,Jessica Smith
+CUST-1444,Robert,Johnson,53,robert.johnson@company.org,(208) 283-2308,South,Apparel,2020-05-31,176.3,17,2.7,0.4,Active,105.78,2020,5,2020Q2,Robert Johnson
+CUST-1179,Sarah,White,,sarah.white@outlook.com,(437) 540-2547,South,Apparel,2020-11-25,1946.68,43,1.2,0.13,Active,1693.61,2020,11,2020Q4,Sarah White
+CUST-1411,Linda,Moore,54,linda.moore@yahoo.com,(141) 686-0134,West,Sports,,1027.13,28,2.9,0.0245,Active,1001.97,,,,Linda Moore
+CUST-1279,Barbara,Garcia,44,,(659) 608-9319,,Home,2023-09-22,1794.04,21,3.1,0.42,Inactive,1040.54,2023,9,2023Q3,Barbara Garcia
+CUST-1020,William,Anderson,36,william.anderson@outlook.com,(824) 008-4271,North,Home,2022-08-19,,31,1.3,0.07,Pending,,2022,8,2022Q3,William Anderson
+CUST-1356,Linda,Miller,26,linda.miller@hotmail.com,(360) 776-3369,Central,Home,,1451.79,,2.7,0.25,Inactive,1088.84,,,,Linda Miller
+CUST-1170,Joseph,Jones,22,joseph.jones@hotmail.com,(790) 320-2041,South,Home,2023-04-25,221.6,15,4.2,0.16,Inactive,186.14,2023,4,2023Q2,Joseph Jones
+CUST-1240,James,Davis,33,,,North,Home,,259.87,14,2.2,0.09,Pending,236.48,,,,James Davis
+CUST-1278,Joseph,Johnson,48,joseph.johnson@outlook.com,(960) 567-3030,West,Sports,2023-07-25,147.83,46,,0.05,Inactive,140.44,2023,7,2023Q3,Joseph Johnson
+CUST-1161,Robert,Anderson,,robert.anderson@gmail.com,(514) 036-9656,South,Apparel,2023-01-21,954.99,,1.5,0.07,Churned,888.14,2023,1,2023Q1,Robert Anderson
+CUST-1074,Sarah,Taylor,57,sarah.taylor@outlook.com,(792) 499-1251,West,Beauty,2021-01-09,1026.54,25,3.8,0.28,Churned,739.11,2021,1,2021Q1,Sarah Taylor
+CUST-1018,Sarah,Brown,58,sarah.brown@hotmail.com,,West,Home,,495.29,25,3.0,0.1,Active,445.76,,,,Sarah Brown
+CUST-1063,John,White,52,john.white@hotmail.com,,Central,Beauty,,,,2.6,0.14,Inactive,,,,,John White
+CUST-1493,Robert,Taylor,,robert.taylor@outlook.com,(364) 882-0893,Central,Home,2022-12-26,,26,3.3,0.03,Churned,,2022,12,2022Q4,Robert Taylor
+CUST-1048,Michael,Brown,,michael.brown@hotmail.com,(551) 884-4225,Central,Electronics,2021-02-15,993.1,30,4.5,0.36,Churned,635.58,2021,2,2021Q1,Michael Brown
+CUST-1021,Linda,Brown,56,,,North,Home,2020-07-22,536.65,36,3.8,0.1,Pending,482.98,2020,7,2020Q3,Linda Brown
+CUST-1425,Barbara,Jones,56,barbara.jones@company.org,(934) 065-2775,South,Home,2023-08-31,0.0,43,3.8,,Active,,2023,8,2023Q3,Barbara Jones
+CUST-1193,Barbara,Anderson,30,barbara.anderson@company.org,,South,Beauty,,1455.96,30,4.1,0.43,Churned,829.9,,,,Barbara Anderson
+CUST-1216,Richard,Taylor,60,,(094) 818-1398,North,Apparel,2023-03-13,956.91,35,,0.22,Inactive,746.39,2023,3,2023Q1,Richard Taylor
+CUST-1245,Patricia,Wilson,19,patricia.wilson@hotmail.com,(100) 409-0138,East,Home,,951.73,24,4.8,0.03,Inactive,923.18,,,,Patricia Wilson
+CUST-1364,Sarah,Davis,70,sarah.davis@company.org,,East,Apparel,2023-11-17,,,3.0,0.03,Churned,,2023,11,2023Q4,Sarah Davis
+CUST-1060,William,Smith,20,william.smith@gmail.com,(017) 046-2265,Central,Home,2022-02-12,1928.65,23,,0.38,,1195.76,2022,2,2022Q1,William Smith
+CUST-1177,Susan,White,41,susan.white@company.org,(832) 538-1793,North,Sports,2021-07-01,561.52,32,3.7,,Churned,,2021,7,2021Q3,Susan White
+CUST-1450,James,Davis,33,james.davis@company.org,(452) 790-5040,North,Home,,1649.64,38,4.2,0.36,Inactive,1055.77,,,,James Davis
+CUST-1056,Patricia,Davis,60,patricia.davis@yahoo.com,(657) 120-8267,North,Apparel,2024-03-28,1295.34,37,,0.5,Pending,647.67,2024,3,2024Q1,Patricia Davis
+CUST-1255,Jennifer,Jackson,68,jennifer.jackson@company.org,(418) 186-1515,North,Apparel,2020-10-26,204.91,7,,0.24,,155.73,2020,10,2020Q4,Jennifer Jackson
+CUST-1386,David,Thomas,44,david.thomas@outlook.com,(837) 441-7158,North,Electronics,2020-09-20,362.44,16,,,Active,,2020,9,2020Q3,David Thomas
+CUST-1198,Robert,Jackson,48,,,North,Home,2023-02-17,1814.62,,2.7,0.18,Churned,1487.99,2023,2,2023Q1,Robert Jackson
+CUST-1069,John,Taylor,36,john.taylor@gmail.com,(839) 826-2244,,Sports,2020-05-09,847.99,,3.5,,Churned,,2020,5,2020Q2,John Taylor
+CUST-1169,David,Williams,59,,(346) 157-1732,West,Electronics,2024-01-14,783.65,32,2.4,0.2,Active,626.92,2024,1,2024Q1,David Williams
+CUST-1186,Mary,Harris,20,,,Central,Beauty,2021-12-13,1006.26,37,,0.09,Active,915.7,2021,12,2021Q4,Mary Harris
+CUST-1036,John,Johnson,66,john.johnson@gmail.com,(679) 764-3815,South,Apparel,2023-10-20,1337.59,39,4.1,0.06,Inactive,1257.33,2023,10,2023Q4,John Johnson
